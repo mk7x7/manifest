@@ -5,16 +5,17 @@
 <remote name="hub" fetch="https://github.com" />
         
   <!-- Device Trees -->
-  <project path="device/xiaomi/merlinx" name="mt6768-dev/android_device_xiaomi_merlinx.git" remote="hub" revision="lineage-23.2"  />
+  <project path="device/xiaomi/lancelot" name="mk7x7/android_device_xiaomi_lancelot-s.git" remote="hub" revision="lineage-23.2"  />
+  <project path="device/xiaomi/merlinx" name="mk7x7/android_device_xiaomi_merlinx-s.git" remote="hub" revision="lineage-23.2"  />
         
   <!-- Common Device Tree -->
-  <project path="device/xiaomi/mt6768-common" name="mk7x7/android_device_xiaomi_mt6768-common.git" remote="hub" revision="axion"  />
+  <project path="device/xiaomi/mt6768-common" name="m7x7/android_device_xiaomi_mt6768-common" remote="hub" revision="lineage-23.2"  />
   
   <!-- Kernel Trees-->
-  <project path="kernel/xiaomi/mt6768" name="mt6768-dev/android_kernel_xiaomi_mt6768.git" remote="hub" revision="lineage-23.2" />
+  <project path="kernel/xiaomi/mt6768" name="LineageOS/android_kernel_xiaomi_mt6768" remote="hub" revision="lineage-23.2" />
         
   <!-- Vendor Tree -->
-  <project path="vendor/xiaomi/mt6768-common" name="mt6768-dev/proprietary_vendor_xiaomi_mt6768-common.git" remote="hub" revision="lineage-23.2"  />
-  <project path="vendor/xiaomi/merlinx" name="mt6768-dev/proprietary_vendor_xiaomi_merlinx.git" remote="hub" revision="lineage-23.2"  />
-
+  <project path="vendor/xiaomi/mt6768-common" name="TheMuppets/proprietary_vendor_xiaomi_mt6768-common.git" remote="hub" revision="lineage-23.2"  />
+  <project path="vendor/xiaomi/lancelot" name="TheMuppets/proprietary_vendor_xiaomi_lancelot.git" remote="hub" revision="lineage-23.2"  />
+  <project path="vendor/xiaomi/merlinx" name="TheMuppets/proprietary_vendor_xiaomi_merlinx.git" remote="hub" revision="lineage-23.2"  />
 </manifest>

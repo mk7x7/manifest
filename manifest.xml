@@ -32,4 +32,8 @@
 
   <!-- Custom fonts -->
   <project path="vendor/addons" name="mk7x7/android_vendor_addons" remote="hub" revision="main"  />
+
+  <!-- LineageOS Vendor -->
+  <remove-project name="LineageOS/android_vendor_lineage" />
+  <project path="vendor/lineage" name="mk7x7/android_vendor_lineage" remote="hub" revision="lineage-20.0"  />
 </manifest>
